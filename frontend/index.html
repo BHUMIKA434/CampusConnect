@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CampusConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-card">
+
+    <h1>CampusConnect</h1>
+    <p class="subtitle">Mentor Discovery System</p>
+
+    <!-- CHOICE SCREEN -->
+    <div id="choiceBox">
+        <button onclick="showGuest()">Find Mentors</button>
+        <button class="secondary-btn" onclick="showRegister()">Register as Mentor</button>
+    </div>
+
+    <!-- GUEST SEARCH -->
+    <div id="guestSection" style="display:none;">
+        <h2>Find Mentors</h2>
+
+        <input type="text" id="college" placeholder="Enter your college">
+        <input type="text" id="city" placeholder="Enter your city">
+        <input type="text" id="state" placeholder="Enter your state">
+        <input type="text" id="skills" placeholder="Enter skills e.g. C++, DSA">
+        <input type="text" id="hobbies" placeholder="Enter hobbies">
+
+        <button onclick="getRecommendations()">Find Mentors</button>
+        <button id="clearBtn" class="secondary-btn" onclick="resetGuest()" style="display:none;">Clear</button>
+
+        <div id="mentorList"></div>
+    </div>
+
+    <!-- REGISTER -->
+    <div id="registerSection" style="display:none;">
+        <h2>Register as Mentor</h2>
+
+        <input id="m_name" placeholder="Name">
+        <input id="m_college" placeholder="College">
+        <input id="m_city" placeholder="City">
+        <input id="m_state" placeholder="State">
+        <input id="m_skills" placeholder="Skills comma separated">
+        <input id="m_hobbies" placeholder="Hobbies">
+
+        <button onclick="registerMentor()">Submit</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

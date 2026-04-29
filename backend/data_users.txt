@@ -1,0 +1,5 @@
+1|Manish|mentor|ABC College|Dehradun|Uttarakhand|Python,Web Dev|Music,Coding
+2|Kriti|mentor|GEU|Delhi|NCR|Golang,DSA|Running,Reading
+3|Aman|mentor|UPES|Dehradun|Uttarakhand|C++,DSA,Java|Chess,Music
+4|Riya|mentor|UPES|Dehradun|Uttarakhand|Python,ML,DSA|Dance,Music
+5|Reena|mentor|uttaranchal|dehradun|uttarakhand|blockchain|sports
